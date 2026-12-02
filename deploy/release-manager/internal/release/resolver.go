@@ -9,10 +9,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/artifact"
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/contract"
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/state"
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/trust"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/artifact"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/contract"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/state"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/trust"
 )
 
 const (

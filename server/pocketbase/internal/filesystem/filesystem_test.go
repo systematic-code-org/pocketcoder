@@ -30,10 +30,10 @@ import (
 	"github.com/google/uuid"
 	"github.com/pocketbase/pocketbase/core"
 	"github.com/pocketbase/pocketbase/tests"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/dockerapi"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/operation"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/dockerapi"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/operation"
 
-	_ "github.com/qtpi-bonding-org/pocketcoder/backend/pb_migrations"
+	_ "github.com/systematic-code-org/pocketcoder/backend/pb_migrations"
 )
 
 type fakeFile struct {

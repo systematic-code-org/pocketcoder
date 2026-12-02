@@ -13,7 +13,7 @@ vps_promote_candidate() {
   local digest sequence pointer pointer_digest pointer_sequence channel_path
 
   : "${GH_TOKEN:?GH_TOKEN must be injected by the secrets-daemon}"
-  api='https://api.github.com/repos/qtpi-bonding-org/pocketcoder/actions'
+  api='https://api.github.com/repos/systematic-code-org/pocketcoder/actions'
   auth=(-H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json')
   source_commit=$(git -C "$repo_root" rev-parse HEAD)
 

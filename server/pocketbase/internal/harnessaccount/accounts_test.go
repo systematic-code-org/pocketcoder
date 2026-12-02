@@ -5,8 +5,8 @@ import (
 
 	"github.com/pocketbase/pocketbase/core"
 	"github.com/pocketbase/pocketbase/tests"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/harnessaccount"
-	_ "github.com/qtpi-bonding-org/pocketcoder/backend/pb_migrations"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/harnessaccount"
+	_ "github.com/systematic-code-org/pocketcoder/backend/pb_migrations"
 )
 
 func TestResolveIsScopedByProviderNotJustHarness(t *testing.T) {

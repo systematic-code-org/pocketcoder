@@ -45,11 +45,11 @@ import (
 	"github.com/ag-ui-protocol/ag-ui/sdks/community/go/pkg/core/events"
 	acpsdk "github.com/coder/acp-go-sdk"
 	"github.com/pocketbase/pocketbase/core"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/coordinator"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/dockerapi"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/harnessvolume"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/hooks"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/sessionprofile"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/coordinator"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/dockerapi"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/harnessvolume"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/hooks"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/sessionprofile"
 )
 
 func TestLiveOpencodeCredentialSyncProducesRealReply(t *testing.T) {

@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/contract"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/contract"
 )
 
 type fakeImageRuntime struct {

@@ -30,7 +30,7 @@ final Uri _reportAiContentUri = Uri(
 final Uri _privacyPolicyUri = Uri.parse('https://pocketcoder.org/privacy/');
 final Uri _termsOfServiceUri = Uri.parse('https://pocketcoder.org/terms/');
 final Uri _sourceCodeUri =
-    Uri.parse('https://github.com/qtpi-bonding-org/pocketcoder');
+    Uri.parse('https://github.com/systematic-code-org/pocketcoder');
 
 bool _hasPendingMcp(McpState state) =>
     state.status == UiFlowStatus.success &&

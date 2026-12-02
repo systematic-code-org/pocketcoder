@@ -20,9 +20,9 @@ import (
 
 	"github.com/pocketbase/pocketbase/core"
 
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/harnessaccount"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/harnessauth"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/operation"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/harnessaccount"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/harnessauth"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/operation"
 )
 
 type harnessAuthRequest struct {

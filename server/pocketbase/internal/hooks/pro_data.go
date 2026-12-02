@@ -28,7 +28,7 @@ import (
 	"time"
 
 	"github.com/pocketbase/pocketbase/core"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/operation"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/operation"
 )
 
 func AddProDataOperations(app core.App, registry *operation.Registry) {

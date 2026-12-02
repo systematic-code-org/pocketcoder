@@ -75,7 +75,7 @@ func writeReleaseState(t *testing.T, root, artifactURL string, payload []byte, c
 	}
 	manifest := map[string]any{
 		"schemaVersion": 1, "serverVersion": "1.0.0",
-		"sourceRepository": "qtpi-bonding-org/pocketcoder", "sourceCommit": testRelease,
+		"sourceRepository": "systematic-code-org/pocketcoder", "sourceCommit": testRelease,
 		"builtAt": "2026-08-10T00:00:00Z", "platform": map[string]any{"os": "linux", "architecture": "amd64"},
 		"dataVersion": 1, "minimumUpgradeFromDataVersion": 1,
 		"compatibility": map[string]any{}, "documents": map[string]any{},

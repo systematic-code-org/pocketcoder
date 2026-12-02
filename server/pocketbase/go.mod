@@ -1,4 +1,4 @@
-module github.com/qtpi-bonding-org/pocketcoder/backend
+module github.com/systematic-code-org/pocketcoder/backend
 
 go 1.27
 

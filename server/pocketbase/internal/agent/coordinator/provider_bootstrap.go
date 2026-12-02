@@ -21,7 +21,7 @@ package coordinator
 import (
 	"context"
 
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/acp"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/acp"
 )
 
 // ProviderBootstrap prepares a harness connection so profile.Provider is

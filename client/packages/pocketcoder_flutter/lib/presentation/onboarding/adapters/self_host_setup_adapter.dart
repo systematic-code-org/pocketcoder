@@ -7,7 +7,7 @@ import 'package:pocketcoder_flutter/presentation/onboarding/widgets/self_host_se
 import 'package:url_launcher/url_launcher.dart';
 
 const _selfHostSetupGuide =
-    'https://github.com/qtpi-bonding-org/pocketcoder#quick-start';
+    'https://github.com/systematic-code-org/pocketcoder#quick-start';
 
 class SelfHostSetupAdapter extends StatelessWidget {
   const SelfHostSetupAdapter({super.key});

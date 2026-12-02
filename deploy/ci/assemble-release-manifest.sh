@@ -141,7 +141,7 @@ jq -S -n \
   {
     schemaVersion:1,
     serverVersion:$serverVersion,
-    sourceRepository:"qtpi-bonding-org/pocketcoder",
+    sourceRepository:"systematic-code-org/pocketcoder",
     sourceCommit:$sourceCommit,
     builtAt:$builtAt,
     platform:{os:"linux",architecture:"amd64"},

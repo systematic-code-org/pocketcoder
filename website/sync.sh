@@ -103,7 +103,7 @@ hero:
       icon: right-arrow
       variant: primary
     - text: View on Codeberg
-      link: https://codeberg.org/qtpi-bonding-org/pocketcoder
+      link: https://codeberg.org/systematic-code-org/pocketcoder
       icon: external
 ---
 EOF

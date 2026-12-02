@@ -30,9 +30,9 @@ import (
 	"github.com/getkin/kin-openapi/routers/gorillamux"
 	"github.com/pocketbase/pocketbase/apis"
 	"github.com/pocketbase/pocketbase/core"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/harnessauth"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/mcpserver"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/operation"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/harnessauth"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/mcpserver"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/operation"
 )
 
 // openAPIBundlePath is relative to this package's own directory

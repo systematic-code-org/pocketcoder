@@ -33,8 +33,8 @@ import (
 	"github.com/ag-ui-protocol/ag-ui/sdks/community/go/pkg/core/events"
 	acpsdk "github.com/coder/acp-go-sdk"
 	"github.com/google/uuid"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/acp"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/agui"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/acp"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/agui"
 )
 
 type Config struct {

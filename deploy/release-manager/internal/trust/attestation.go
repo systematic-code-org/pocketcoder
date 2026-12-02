@@ -30,7 +30,7 @@ func (policy GitHubAttestationPolicy) Validate() error {
 	if policy.Repository == "" || policy.WorkflowRef == "" {
 		return fmt.Errorf("GitHub attestation policy requires repository and workflow ref")
 	}
-	if policy.Repository != "qtpi-bonding-org/pocketcoder" {
+	if policy.Repository != "systematic-code-org/pocketcoder" {
 		return fmt.Errorf("unsupported GitHub attestation repository %q", policy.Repository)
 	}
 	if policy.WorkflowRef[0] != '.' {
@@ -81,7 +81,7 @@ func (verifier GitHubVerifier) Verify(role string, subject, bundleBytes []byte) 
 		return fmt.Errorf("unsupported GitHub attestation role %q", role)
 	}
 	return (AttestationVerifier{Policy: GitHubAttestationPolicy{
-		Repository: "qtpi-bonding-org/pocketcoder", WorkflowRef: workflow,
+		Repository: "systematic-code-org/pocketcoder", WorkflowRef: workflow,
 	}, CachePath: verifier.CachePath}).Verify(subject, bundleBytes)
 }
 

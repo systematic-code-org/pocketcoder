@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "serverVersion": "1.0.0",
-  "sourceRepository": "qtpi-bonding-org/pocketcoder",
+  "sourceRepository": "systematic-code-org/pocketcoder",
   "sourceCommit": "0123456789abcdef0123456789abcdef01234567",
   "builtAt": "2026-08-12T19:30:00Z",
   "platform": {

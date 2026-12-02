@@ -31,8 +31,8 @@ import (
 	"strings"
 
 	"github.com/pocketbase/pocketbase/core"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/dockerapi"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/operation"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/dockerapi"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/operation"
 )
 
 var safeContainerName = regexp.MustCompile(`^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,127}$`)

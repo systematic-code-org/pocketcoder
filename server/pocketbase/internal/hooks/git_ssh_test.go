@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/pocketbase/pocketbase/core"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/gitssh"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/gitssh"
 )
 
 func seedUser(t *testing.T, app core.App, email string) *core.Record {

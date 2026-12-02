@@ -7,9 +7,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/contract"
-	releasecontract "github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/release"
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/state"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/contract"
+	releasecontract "github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/release"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/state"
 )
 
 func TestUpgradeOsFailsClosedWhenTheReleaseCannotBeResolved(t *testing.T) {

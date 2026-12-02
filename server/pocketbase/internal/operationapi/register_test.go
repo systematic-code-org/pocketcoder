@@ -9,8 +9,8 @@ import (
 	"github.com/pocketbase/pocketbase/apis"
 	"github.com/pocketbase/pocketbase/core"
 	"github.com/pocketbase/pocketbase/tests"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/coordinator"
-	_ "github.com/qtpi-bonding-org/pocketcoder/backend/pb_migrations"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/coordinator"
+	_ "github.com/systematic-code-org/pocketcoder/backend/pb_migrations"
 )
 
 // TestRegisterWiresAuthMiddlewareToTheGeneratedStrictServer is the one test

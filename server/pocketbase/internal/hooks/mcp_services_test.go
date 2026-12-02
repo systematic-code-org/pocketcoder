@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/hooks"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/hooks"
 )
 
 func TestMcpGatewayHttpServerUsesBearerAuthorization(t *testing.T) {

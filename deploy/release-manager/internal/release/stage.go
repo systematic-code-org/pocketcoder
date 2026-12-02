@@ -6,9 +6,9 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/artifact"
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/contract"
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/state"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/artifact"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/contract"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/state"
 )
 
 func StageServerFiles(fetcher artifact.Fetcher, manifest contract.Manifest, releaseDigest, releasesDirectory, artifactDirectory string, verify func([]byte) error) (string, error) {

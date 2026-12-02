@@ -33,11 +33,11 @@ import (
 
 	"github.com/pocketbase/pocketbase/core"
 	"github.com/pocketbase/pocketbase/tests"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/pocoprompt"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/harnessaccount"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/ollama"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/sessionprofile"
-	_ "github.com/qtpi-bonding-org/pocketcoder/backend/pb_migrations"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/pocoprompt"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/harnessaccount"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/ollama"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/sessionprofile"
+	_ "github.com/systematic-code-org/pocketcoder/backend/pb_migrations"
 )
 
 // testApp spins up a fresh in-memory PocketBase test app with this repo's

@@ -30,9 +30,9 @@ import (
 	acpsdk "github.com/coder/acp-go-sdk"
 	"github.com/pocketbase/pocketbase/core"
 	"github.com/pocketbase/pocketbase/tests"
-	acp "github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/acp"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/coordinator"
-	_ "github.com/qtpi-bonding-org/pocketcoder/backend/pb_migrations"
+	acp "github.com/systematic-code-org/pocketcoder/backend/internal/agent/acp"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/coordinator"
+	_ "github.com/systematic-code-org/pocketcoder/backend/pb_migrations"
 )
 
 // waitForHarnessProvisioning drains sessionprofile.Build's background

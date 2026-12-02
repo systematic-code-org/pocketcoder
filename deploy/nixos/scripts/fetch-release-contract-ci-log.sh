@@ -3,7 +3,7 @@ set -eu
 
 : "${GH_TOKEN:?GH_TOKEN is required}"
 
-repo=qtpi-bonding-org/pocketcoder
+repo=systematic-code-org/pocketcoder
 workflow=release-contract.yml
 run_id=${1:-}
 

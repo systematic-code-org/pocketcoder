@@ -16,8 +16,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/runtime"
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/snapshot"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/runtime"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/snapshot"
 )
 
 type dockerFixtureOperations struct {

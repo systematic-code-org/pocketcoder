@@ -20,8 +20,8 @@ package ollama
 
 import (
 	"context"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/dockerapi"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/releaseartifact"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/dockerapi"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/releaseartifact"
 	"io"
 	"net/http"
 	"net/http/httptest"

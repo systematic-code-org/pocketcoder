@@ -13,7 +13,7 @@ import (
 	"github.com/pocketbase/pocketbase/core"
 	"github.com/pocketbase/pocketbase/tests"
 
-	_ "github.com/qtpi-bonding-org/pocketcoder/backend/pb_migrations"
+	_ "github.com/systematic-code-org/pocketcoder/backend/pb_migrations"
 )
 
 func testApp(t *testing.T) core.App {

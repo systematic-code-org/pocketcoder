@@ -31,7 +31,7 @@ export default defineConfig({
             social: [
                 {
                     label: 'Codeberg',
-                    href: 'https://codeberg.org/qtpi-bonding-org/pocketcoder',
+                    href: 'https://codeberg.org/systematic-code-org/pocketcoder',
                     icon: 'codeberg',
                 },
             ],

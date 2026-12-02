@@ -1,16 +1,16 @@
 package api
 
 import (
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/coordinator"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/coordinator"
 	"net/http"
 	"strings"
 	"testing"
 
 	"github.com/pocketbase/pocketbase/core"
 	"github.com/pocketbase/pocketbase/tests"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/filesystem"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/hooks"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/operation"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/filesystem"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/hooks"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/operation"
 )
 
 // mountAllPocketCoderOperations mounts the same operation registry used by

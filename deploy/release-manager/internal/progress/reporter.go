@@ -11,7 +11,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/state"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/state"
 )
 
 // Sink receives coarse deployment phases suitable for the onboarding UI.

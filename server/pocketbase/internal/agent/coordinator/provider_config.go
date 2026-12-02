@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/acp"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/acp"
 )
 
 const gooseProviderConfigSaveMethod = "_goose/unstable/providers/config/save"

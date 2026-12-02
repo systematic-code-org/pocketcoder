@@ -15,9 +15,9 @@ import (
 	"time"
 
 	"github.com/pocketbase/pocketbase/core"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/pocoprompt"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/dockerapi"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/gitssh"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/pocoprompt"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/dockerapi"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/gitssh"
 )
 
 // archiveCopier is intentionally smaller than dockerapi.Client so the

@@ -39,7 +39,7 @@ packages:
       path: "."
       ref: "653e8140c1ead221e644cf27a39a8c7af508e1c5"
       resolved-ref: "653e8140c1ead221e644cf27a39a8c7af508e1c5"
-      url: "https://github.com/qtpi-bonding-org/ag_ui_widgets_flutter.git"
+      url: "https://github.com/systematic-code-org/ag_ui_widgets_flutter.git"
     source: git
     version: "0.7.0"
   analyzer:
@@ -328,7 +328,7 @@ packages:
       path: "."
       ref: "78ca8da8b52bd750c96443bcefe3ed1edcda5a52"
       resolved-ref: "78ca8da8b52bd750c96443bcefe3ed1edcda5a52"
-      url: "https://github.com/qtpi-bonding-org/flutter_cubit_ui_flow.git"
+      url: "https://github.com/systematic-code-org/flutter_cubit_ui_flow.git"
     source: git
     version: "0.2.0"
   cupertino_icons:
@@ -526,7 +526,7 @@ packages:
       path: "."
       ref: HEAD
       resolved-ref: e8755f5993cb66c6dfd4696df87bf6ef64229756
-      url: "https://github.com/qtpi-bonding-org/flutter_color_palette.git"
+      url: "https://github.com/systematic-code-org/flutter_color_palette.git"
     source: git
     version: "0.1.0"
   flutter_error_privserver:
@@ -535,7 +535,7 @@ packages:
       path: "."
       ref: be38ae65c5889729b3a5a656fd04b23411b17806
       resolved-ref: be38ae65c5889729b3a5a656fd04b23411b17806
-      url: "https://github.com/qtpi-bonding-org/flutter_error_privserver.git"
+      url: "https://github.com/systematic-code-org/flutter_error_privserver.git"
     source: git
     version: "0.1.0"
   flutter_launcher_icons:
@@ -863,7 +863,7 @@ packages:
       path: "."
       ref: "52e2dbca293de29f140a3be76ec95a24d07ee50f"
       resolved-ref: "52e2dbca293de29f140a3be76ec95a24d07ee50f"
-      url: "https://github.com/qtpi-bonding-org/dart_l10n_key_resolver.git"
+      url: "https://github.com/systematic-code-org/dart_l10n_key_resolver.git"
     source: git
     version: "0.1.0"
   leak_tracker:
@@ -1032,7 +1032,7 @@ packages:
       path: "."
       ref: "704a9dd4df2a10bd24a045c8741d521445a14c31"
       resolved-ref: "704a9dd4df2a10bd24a045c8741d521445a14c31"
-      url: "https://github.com/qtpi-bonding-org/flutter_nav_snapshot.git"
+      url: "https://github.com/systematic-code-org/flutter_nav_snapshot.git"
     source: git
     version: "0.1.0"
   nested:
@@ -1225,7 +1225,7 @@ packages:
       path: "."
       ref: "8659fa68f88f30f99266df0a45fe067a4b7797db"
       resolved-ref: "8659fa68f88f30f99266df0a45fe067a4b7797db"
-      url: "https://github.com/qtpi-bonding-org/pocketbase_drift.git"
+      url: "https://github.com/systematic-code-org/pocketbase_drift.git"
     source: git
     version: "0.4.3"
   pointycastle:

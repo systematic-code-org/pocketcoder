@@ -1,7 +1,7 @@
 plugins:
   flutter_lint_generator:
     git:
-      url: git@github-qtpi-bonding-org-flutter_lint_generator:qtpi-bonding-org/flutter_lint_generator.git
+      url: git@github-qtpi-bonding-org-flutter_lint_generator:systematic-code-org/flutter_lint_generator.git
       ref: 8537c34b324d88763967bc9006c9b4ed715e3127
     diagnostics:
       no_hardcoded_colors: true

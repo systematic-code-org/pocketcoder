@@ -30,11 +30,11 @@ import (
 
 	acpsdk "github.com/coder/acp-go-sdk"
 	"github.com/pocketbase/pocketbase/core"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/coordinator"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/pocoprompt"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/dockerapi"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/hooks"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/ollama"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/coordinator"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/pocoprompt"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/dockerapi"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/hooks"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/ollama"
 )
 
 // ErrProvisioning is returned by Build when no

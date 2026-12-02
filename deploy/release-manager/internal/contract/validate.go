@@ -26,7 +26,7 @@ func ValidateManifest(manifest Manifest) error {
 	if manifest.Platform.OS != "linux" || manifest.Platform.Architecture != "amd64" {
 		return fmt.Errorf("unsupported platform %s/%s", manifest.Platform.OS, manifest.Platform.Architecture)
 	}
-	if manifest.SourceRepository != "qtpi-bonding-org/pocketcoder" {
+	if manifest.SourceRepository != "systematic-code-org/pocketcoder" {
 		return fmt.Errorf("unsupported source repository")
 	}
 	if _, err := time.Parse(time.RFC3339, manifest.BuiltAt); err != nil || !strings.HasSuffix(manifest.BuiltAt, "Z") {

@@ -1,6 +1,6 @@
 package osctl
 
-import "github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/transaction"
+import "github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/transaction"
 
 // dataVersionSentinel is a fixed, arbitrary constant every Candidate this
 // adapter builds shares. OS version changes have no PocketBase data version to

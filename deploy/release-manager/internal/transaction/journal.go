@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"os"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/state"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/state"
 )
 
 func loadJournal(path string) (state.Transaction, error) {

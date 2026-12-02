@@ -8,10 +8,10 @@ import (
 
 	"github.com/pocketbase/pocketbase/core"
 	"github.com/pocketbase/pocketbase/tools/cron"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/coordinator"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/ollama"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/operation"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/schedule"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/coordinator"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/ollama"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/operation"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/schedule"
 )
 
 func AddScheduleOperations(app core.App, registry *operation.Registry, coord func() coordinator.AgentRuntime) *schedule.Runner {

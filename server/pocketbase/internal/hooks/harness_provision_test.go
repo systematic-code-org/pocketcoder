@@ -10,9 +10,9 @@ import (
 	"github.com/google/uuid"
 	"github.com/pocketbase/pocketbase/core"
 	"github.com/pocketbase/pocketbase/tests"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/dockerapi"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/harnessvolume"
-	_ "github.com/qtpi-bonding-org/pocketcoder/backend/pb_migrations"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/dockerapi"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/harnessvolume"
+	_ "github.com/systematic-code-org/pocketcoder/backend/pb_migrations"
 )
 
 type fakeInspectClient struct {

@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/trust"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/trust"
 )
 
 func main() {
@@ -37,7 +37,7 @@ func main() {
 	}
 	verifier := trust.AttestationVerifier{
 		Policy: trust.GitHubAttestationPolicy{
-			Repository:  "qtpi-bonding-org/pocketcoder",
+			Repository:  "systematic-code-org/pocketcoder",
 			WorkflowRef: workflowRef,
 		},
 		CachePath: cachePath,

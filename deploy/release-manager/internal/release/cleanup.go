@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"regexp"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/contract"
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/state"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/contract"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/state"
 )
 
 var releaseDigestPattern = regexp.MustCompile(`^[0-9a-f]{64}$`)

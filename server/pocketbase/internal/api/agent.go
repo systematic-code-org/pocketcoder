@@ -33,11 +33,11 @@ import (
 	acpsdk "github.com/coder/acp-go-sdk"
 	"github.com/pocketbase/pocketbase/apis"
 	"github.com/pocketbase/pocketbase/core"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/coordinator"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/hooks"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/ollama"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/operation"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/sessionprofile"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/coordinator"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/hooks"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/ollama"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/operation"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/sessionprofile"
 )
 
 type AgentDeps struct {

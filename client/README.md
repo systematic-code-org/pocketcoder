@@ -82,4 +82,4 @@ the client workspace's licensing terms. See [LICENSE](LICENSE) and
 [README_MONOREPO.md](README_MONOREPO.md) for the workspace rules.
 
 ---
-Built with 💚 by the [QtPi Bonding Org](https://github.com/qtpi-bonding-org).
+Built with 💚 by the [QtPi Bonding Org](https://github.com/systematic-code-org).

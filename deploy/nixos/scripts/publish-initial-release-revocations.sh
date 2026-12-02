@@ -6,7 +6,7 @@
 set -eu
 
 release_base='https://images.relay.pocketcoder.org'
-api='https://api.github.com/repos/qtpi-bonding-org/pocketcoder/actions'
+api='https://api.github.com/repos/systematic-code-org/pocketcoder/actions'
 auth="Authorization: Bearer $GH_TOKEN"
 
 status=$(curl -sS -o /dev/null -w '%{http_code}' \

@@ -30,7 +30,7 @@
       "description": "Human-facing version of the PocketCoder server stack."
     },
     "sourceRepository": {
-      "const": "qtpi-bonding-org/pocketcoder",
+      "const": "systematic-code-org/pocketcoder",
       "description": "Inspectable public source repository for official PocketCoder releases."
     },
     "sourceCommit": {

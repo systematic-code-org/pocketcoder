@@ -9,7 +9,7 @@
 # never echoed).
 set -eu
 
-API="https://api.github.com/repos/qtpi-bonding-org/pocketcoder/actions"
+API="https://api.github.com/repos/systematic-code-org/pocketcoder/actions"
 AUTH="Authorization: Bearer $GH_TOKEN"
 
 WORKFLOW=${POCKETCODER_CI_WORKFLOW:-nixos-image.yml}

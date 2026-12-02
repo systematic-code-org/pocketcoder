@@ -16,7 +16,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/state"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/state"
 )
 
 type Manager struct {

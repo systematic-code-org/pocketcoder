@@ -37,7 +37,7 @@ at least 2 GiB RAM. 4 GiB is recommended for operational headroom.
 From a checked-out public PocketCoder commit on the VPS:
 
 ```bash
-git clone https://github.com/qtpi-bonding-org/pocketcoder.git
+git clone https://github.com/systematic-code-org/pocketcoder.git
 cd pocketcoder
 git checkout <reviewed-commit>
 ./deploy.sh

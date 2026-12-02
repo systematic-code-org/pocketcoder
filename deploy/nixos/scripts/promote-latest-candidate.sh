@@ -20,7 +20,7 @@ channel=${1:?channel is required}
 case "$channel" in stable | beta | nightly) ;; *) echo "invalid channel" >&2; exit 1 ;; esac
 commit_override=${2:-}
 
-api='https://api.github.com/repos/qtpi-bonding-org/pocketcoder/actions'
+api='https://api.github.com/repos/systematic-code-org/pocketcoder/actions'
 auth="Authorization: Bearer $GH_TOKEN"
 ref=$(git symbolic-ref --short HEAD 2>/dev/null || true)
 case "$ref" in
@@ -79,6 +79,6 @@ payload=$(jq -n --arg channel "$channel" --arg digest "$digest" \
   --arg ref "$ref" \
   '{ref:$ref,inputs:{channel:$channel,manifest_sha256:$digest,sequence:"next"}}')
 curl -sf -X POST -H "$auth" -H 'Accept: application/vnd.github+json' \
-  'https://api.github.com/repos/qtpi-bonding-org/pocketcoder/actions/workflows/release-promotion.yml/dispatches' \
+  'https://api.github.com/repos/systematic-code-org/pocketcoder/actions/workflows/release-promotion.yml/dispatches' \
   -d "$payload"
 echo "promotion dispatched: ref=$ref channel=$channel manifest=$digest source_run=$run"

@@ -54,11 +54,11 @@ SDK_PACKAGES = {
 # actually meant to be free and just hasn't been licensed yet -- not as a
 # way to silence a real finding.
 PENDING_LICENSE_ALLOWLIST = {
-    "cubit_ui_flow": "https://github.com/qtpi-bonding-org/flutter_cubit_ui_flow",
-    "flutter_color_palette": "https://github.com/qtpi-bonding-org/flutter_color_palette",
-    "l10n_key_resolver": "https://github.com/qtpi-bonding-org/dart_l10n_key_resolver",
-    "ag_ui_widgets_flutter": "https://github.com/qtpi-bonding-org/ag_ui_widgets_flutter",
-    "nav_snapshot": "https://github.com/qtpi-bonding-org/flutter_nav_snapshot",
+    "cubit_ui_flow": "https://github.com/systematic-code-org/flutter_cubit_ui_flow",
+    "flutter_color_palette": "https://github.com/systematic-code-org/flutter_color_palette",
+    "l10n_key_resolver": "https://github.com/systematic-code-org/dart_l10n_key_resolver",
+    "ag_ui_widgets_flutter": "https://github.com/systematic-code-org/ag_ui_widgets_flutter",
+    "nav_snapshot": "https://github.com/systematic-code-org/flutter_nav_snapshot",
 }
 
 PUB_CACHE = os.environ.get("PUB_CACHE", os.path.expanduser("~/.pub-cache"))

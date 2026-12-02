@@ -16,7 +16,7 @@ import 'error_inbox_diagnostics_state.dart';
 // limits. The report is copied to the clipboard instead -- the reviewer
 // pastes it once the issue page opens.
 final Uri _newIssueBaseUri =
-    Uri.parse('https://github.com/qtpi-bonding-org/pocketcoder/issues/new');
+    Uri.parse('https://github.com/systematic-code-org/pocketcoder/issues/new');
 
 class ErrorInboxDiagnosticsCubit extends AppCubit<ErrorInboxDiagnosticsState> {
   ErrorInboxDiagnosticsCubit(this._releaseStatusService, this._launcher)

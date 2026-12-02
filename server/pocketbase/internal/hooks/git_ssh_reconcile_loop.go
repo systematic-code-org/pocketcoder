@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/pocketbase/pocketbase/core"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/gitssh"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/gitssh"
 )
 
 type gitSSHReconciler interface {

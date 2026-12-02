@@ -28,7 +28,7 @@ import (
 	"time"
 
 	acpsdk "github.com/coder/acp-go-sdk"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/acp"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/acp"
 )
 
 // Target identifies the harness_instances row a session should dial —

@@ -36,10 +36,10 @@ import (
 
 	"github.com/google/uuid"
 	"github.com/pocketbase/pocketbase/core"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/dockerapi"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/harnessaccount"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/harnessvolume"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/releaseartifact"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/dockerapi"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/harnessaccount"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/harnessvolume"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/releaseartifact"
 )
 
 // inspector is the minimal interface ResolveWorkspaceVolumeAndNetwork needs

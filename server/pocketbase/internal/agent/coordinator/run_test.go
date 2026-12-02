@@ -11,7 +11,7 @@ import (
 
 	"github.com/ag-ui-protocol/ag-ui/sdks/community/go/pkg/core/events"
 	acpsdk "github.com/coder/acp-go-sdk"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/acp"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/acp"
 )
 
 func testCoordinator(t *testing.T, dial DialFunc) *Coordinator {

@@ -33,8 +33,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/dockerapi"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/releaseartifact"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/dockerapi"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/releaseartifact"
 )
 
 const DefaultURL = "http://ollama:11434"

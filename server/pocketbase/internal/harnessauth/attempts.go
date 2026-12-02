@@ -25,7 +25,7 @@ import (
 	"time"
 
 	"github.com/pocketbase/pocketbase/core"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/harnessaccount"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/harnessaccount"
 )
 
 // Sentinel errors ResolveAccountAndAttempt returns for the two genuinely

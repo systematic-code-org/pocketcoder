@@ -236,7 +236,7 @@ void main() {
     expect(launcher.opened, hasLength(1));
     expect(
       launcher.opened.single.toString(),
-      'https://github.com/qtpi-bonding-org/pocketcoder/issues/new'
+      'https://github.com/systematic-code-org/pocketcoder/issues/new'
       '?title=ChatCubit%3A+CHAT_001',
     );
   });

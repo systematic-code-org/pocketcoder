@@ -1,4 +1,4 @@
-module github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager
+module github.com/systematic-code-org/pocketcoder/deploy/release-manager
 
 go 1.25.8
 

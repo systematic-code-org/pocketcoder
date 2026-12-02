@@ -6,10 +6,10 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/contract"
-	releasecontract "github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/release"
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/state"
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/transaction"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/contract"
+	releasecontract "github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/release"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/state"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/transaction"
 )
 
 func TestDiscoverLocalSelectionsPreservesAcquiredHarnessesAndOptionalImages(t *testing.T) {

@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/transaction"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/transaction"
 )
 
 type fakeController struct {

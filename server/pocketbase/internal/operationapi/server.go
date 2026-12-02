@@ -12,21 +12,21 @@ import (
 	"time"
 
 	acpsdk "github.com/coder/acp-go-sdk"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/agent/coordinator"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/agent/coordinator"
 	"net/http"
 
 	"github.com/pocketbase/pocketbase/apis"
 	"github.com/pocketbase/pocketbase/core"
 	"github.com/pocketbase/pocketbase/tools/router"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/api"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/errorutil"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/filesystem"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/hooks"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/mcpserver"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/ollama"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/openapi"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/operation"
-	"github.com/qtpi-bonding-org/pocketcoder/backend/internal/schedule"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/api"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/errorutil"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/filesystem"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/hooks"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/mcpserver"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/ollama"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/openapi"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/operation"
+	"github.com/systematic-code-org/pocketcoder/backend/internal/schedule"
 )
 
 type requestEventContextKey struct{}

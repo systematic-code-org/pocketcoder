@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/qtpi-bonding-org/pocketcoder/deploy/release-manager/internal/contract"
+	"github.com/systematic-code-org/pocketcoder/deploy/release-manager/internal/contract"
 )
 
 func TestBuildMetadataStatusUsesSelectedArtifacts(t *testing.T) {
